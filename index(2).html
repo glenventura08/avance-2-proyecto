@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OneStore - Segundo Avance</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+}
+header{
+    background:#0d6efd;
+    color:white;
+    padding:15px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right:15px;
+}
+section{
+    padding:40px;
+}
+.hero{
+    text-align:center;
+    background:white;
+}
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,.1);
+    text-align:center;
+}
+.card img{
+    width:100%;
+    height:auto;
+    border-radius:8px;
+    margin-bottom:12px;
+}
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+}
+button{
+    margin-top:10px;
+    padding:10px 20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>OneStore</h1>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#productos">Productos</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+</header>
+
+<section id="inicio" class="hero">
+    <h2>Tienda de Tecnología</h2>
+    <p>Venta de laptops, celulares y accesorios tecnológicos.</p>
+    <img src="https://via.placeholder.com/600x300?text=Hero+OneStore" alt="Hero OneStore">
+</section>
+
+<section id="productos">
+    <h2>Productos Destacados</h2>
+    <div class="productos">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Laptop+HP" alt="Laptop HP">
+            <h3>Laptop HP</h3>
+            <p>S/ 3,000</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Celular+Samsung" alt="Celular Samsung">
+            <h3>Celular Samsung</h3>
+            <p>S/ 1,500</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Audífonos+Bluetooth" alt="Audífonos Bluetooth">
+            <h3>Audífonos Bluetooth</h3>
+            <p>S/ 250</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150?text=Teclado+Mecánico" alt="Teclado Mecánico">
+            <h3>Teclado Mecánico</h3>
+            <p>S/ 180</p>
+        </div>
+    </div>
+</section>
+
+<section id="nosotros">
+    <h2>Nosotros</h2>
+    <p>OneStore es una tienda orientada a la venta de productos tecnológicos,
+    ofreciendo calidad, garantía y atención al cliente.</p>
+    <img src="https://via.placeholder.com/600x300?text=Nosotros+OneStore" alt="Nosotros OneStore">
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <form>
+        <input type="text" placeholder="Nombre">
+        <input type="email" placeholder="Correo">
+        <textarea placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 OneStore - Segundo Avance del Proyecto</p>
+</footer>
+
+</body>
+</html>
